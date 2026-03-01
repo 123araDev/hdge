@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lightweight 3D Game Engine</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #000;
+            font-family: Arial, sans-serif;
+        }
+        
+        #container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+        
+        #canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        
+        #ui {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+        
+        #controls {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas"></canvas>
+        <div id="ui">
+            <div>Draw Calls: <span id="drawCalls">0</span></div>
+            <div>FPS: <span id="fps">0</span></div>
+        </div>
+        <div id="controls">
+            <div>WASD: Move | Mouse: Look Around</div>
+            <div>Space: Move Up | Shift: Move Down</div>
+        </div>
+    </div>
+
+    <!-- Engine Scripts -->
+    <script src="math/Vector3.js"></script>
+    <script src="math/Matrix4.js"></script>
+    <script src="math/Quaternion.js"></script>
+    <script src="render/Shader.js"></script>
+    <script src="render/Material.js"></script>
+    <script src="render/Mesh.js"></script>
+    <script src="render/Texture.js"></script>
+    <script src="core/Entity.js"></script>
+    <script src="core/Component.js"></script>
+    <script src="core/Scene.js"></script>
+    <script src="core/Engine.js"></script>
+    <script src="render/Renderer.js"></script>
+    <script src="loaders/AssetManager.js"></script>
+    <script src="loaders/GLTFLoader.js"></script>
+    <script src="runtime/GameLoop.js"></script>
+    <script src="example.js"></script>
+</body>
+</html>
